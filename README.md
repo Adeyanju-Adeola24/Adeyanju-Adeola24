@@ -1,45 +1,79 @@
-Hi there, I'm Adeyanju Adeola! 👋
+👋 Hi, I'm Adeyanju Adeola
 
-Software Engineer | Frontend Developer | AI Enthusiast
+Software Engineer | Web Developer | AI & Automation Enthusiast
 
-About Me
+<p align="center">
+  Building practical software, intelligent applications, and digital solutions.
+</p>BUILD. SECURE. INTELLIGENT. CONNECTED.
 
-I'm a Software Engineer and Web Developer based in Nigeria. I enjoy building modern, responsive web applications, exploring artificial intelligence, and developing practical software solutions that solve real-world problems.
+---
 
-I'm passionate about technology, cybersecurity, automation, and continuous learning.
+🚀 About Me
 
-🔭 I'm currently working on
+I'm a Software Engineering student and developer based in Nigeria, passionate about building modern web applications, business software, and AI-powered solutions.
 
-- Building AI-powered applications and intelligent automation systems.
-- Developing modern websites and web applications.
-- Creating business management solutions, including POS and e-commerce systems.
+I enjoy turning ideas into functional products, solving real-world problems through technology, and exploring emerging technologies.
 
-🌱 I'm currently learning
+- 💻 Interested in Web Development and Software Engineering.
+- 🤖 Exploring AI, intelligent agents, and automation.
+- 🔐 Interested in Cybersecurity and secure software development.
+- 🌍 Open to freelance projects, collaborations, and opportunities.
 
-- Advanced JavaScript and React.js.
-- Backend development with Node.js.
-- Artificial Intelligence, AI agents, and automation.
-- Cybersecurity and secure software development.
+🔭 What I'm Building
 
-💬 Ask me about
+- EkitiMarket – An e-commerce platform designed for local businesses and customers.
+- MercuryPOS – A point-of-sale and business management solution.
+- AI Store Assistant – An intelligent assistant for store operations and customer support.
+- CYBERX AI LAB – Exploring AI-powered development, automation, and cybersecurity solutions.
 
-- Frontend Web Development (HTML, CSS, JavaScript).
-- React.js and Node.js.
-- AI tools, automation, and AI-powered applications.
-- Website development and software solutions.
+🌱 Currently Learning
+
+- Advanced JavaScript and React.
+- Backend development with Node.js and Express.
+- Artificial Intelligence and AI agents.
+- Cybersecurity and application security.
+- Software architecture and system design.
 
 🛠️ Technologies & Tools
 
-- HTML5 | CSS3 | JavaScript
-- React.js | Tailwind CSS
-- Node.js | Express.js
-- Git | GitHub
-- AI Development & Automation
+Languages
 
-🎯 My Goal
+- JavaScript
+- HTML5
+- CSS3
 
-To build innovative software, explore emerging technologies, and create intelligent solutions that make a difference.
+Frameworks & Libraries
 
-⚡ Motto
+- React.js
+- Tailwind CSS
+- Node.js
+- Express.js
 
-BUILD. SECURE. INTELLIGENT. CONNECTED.
+Tools
+
+- Git & GitHub
+- VS Code
+- OpenCode
+- AI Development Tools
+
+💬 Ask Me About
+
+- Website and Web Application Development
+- Frontend Development
+- Business Software and POS Systems
+- AI Integration and Automation
+- Technology and Software Solutions
+
+🤝 Let's Connect
+
+I'm open to working with clients, developers, startups, and companies on interesting projects.
+
+
+
+---
+
+<p align="center">
+  <b>BUILD. SECURE. INTELLIGENT. CONNECTED.</b>
+</p><p align="center">
+  © Adeyanju Adeola | CYBERX AI LAB
+</p>
