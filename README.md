@@ -12,7 +12,8 @@
 
 **BUILD. SECURE. INTELLIGENT. CONNECTED.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-adeyanju--adeola24.github.io-0ea5e9?style=for-the-badge&logo=github)](https://adeyanju-adeola24.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-adeyanju--adeola24.github.io-0ea5e9?style=for-the-badge&logo=github)](https://adeyanju-adeola24.github.io/portfolio/)
+[![Hollap](https://img.shields.io/badge/Hollap-Live-ff5c35?style=for-the-badge&logo=vercel)](https://adeyanju-adeola24.github.io/)
 [![Tiny Workers](https://img.shields.io/badge/Tiny_Workers-Portfolio-ffb800?style=for-the-badge&logo=githubactions)](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-Adeyanju--Adeola24-181717?style=for-the-badge&logo=github)](https://github.com/Adeyanju-Adeola24)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Gateway-ff6b35?style=for-the-badge&logo=openclaw)](https://github.com/Adeyanju-Adeola24/openclaw-cloud)
@@ -35,9 +36,19 @@ I enjoy turning ideas into functional products, solving real-world problems thro
 
 ---
 
+## 🎬 Portfolio
+
+My portfolio that **assembles itself**. Twelve agents fly in, place the headline, wire the cards, count the numbers and sign it off — live in the browser.
+
+[![Portfolio](assets/portfolio.png)](https://adeyanju-adeola24.github.io/portfolio/)
+
+**[Open it →](https://adeyanju-adeola24.github.io/portfolio/)** · **[Source →](https://github.com/Adeyanju-Adeola24/portfolio)** · `Space` to start · `R` to replay · `A` for slow glide
+
+---
+
 ## 🎬 Tiny Workers Portfolio
 
-A portfolio that **builds itself**. A crew of tiny pixel workers cranes the headline into place, carries in every project, paints the colours, welds the buttons, then clocks out.
+A second portfolio, built differently: a crew of tiny pixel workers cranes the headline into place, carries in every project, paints the colours, welds the buttons, then clocks out.
 
 Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Every sprite, spark and sound is generated in code at runtime.
 
@@ -51,6 +62,7 @@ Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Ever
 
 | Project | Live Site | Stack |
 |---|---|---|
+| **Portfolio** | [Agent-built portfolio](https://adeyanju-adeola24.github.io/portfolio/) | HTML · CSS · JS · Canvas |
 | **Tiny Workers Portfolio** | [Self-building portfolio](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/) | HTML · CSS · JS · Web Audio |
 | **Hollap** | [adeyanju-adeola24.github.io](https://adeyanju-adeola24.github.io/) | Next.js · TypeScript · Tailwind |
 | **Hollap Investor Deck** | [Investor deck](https://adeyanju-adeola24.github.io/investor-deck) | Next.js · TypeScript |
@@ -66,6 +78,7 @@ Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Ever
 
 | Project | Description | Status |
 |---|---|---|
+| **Portfolio** | Portfolio that assembles itself — twelve agents build the page live | 🟢 Live |
 | **Hollap** | Commerce infrastructure for Africa's youth economy — trusted storefronts, payments and logistics tooling | 🟢 Live |
 | **Tiny Workers Portfolio** | A portfolio that builds itself, animated by a crew of pixel workers | 🟢 Live |
 | **EkitiMarket** | E-commerce platform for local businesses and customers | 🛠️ In progress |
@@ -77,6 +90,7 @@ Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Ever
 
 ## 🛠️ Featured Repositories
 
+- **[portfolio](https://github.com/Adeyanju-Adeola24/portfolio)** — Portfolio that assembles itself: twelve agent cursors place every section live on a 16-layer schedule.
 - **[tiny-workers-portfolio](https://github.com/Adeyanju-Adeola24/tiny-workers-portfolio)** — Self-building portfolio site: pixel crew, crane, painter, welder and Web Audio sound, all in code.
 - **[openclaw-cloud](https://github.com/Adeyanju-Adeola24/openclaw-cloud)** — Always-on OpenClaw gateway on GitHub Actions. $0, no card, unlimited public-repo minutes.
 - **[sonali-creator-hub](https://github.com/Adeyanju-Adeola24/sonali-creator-hub)** — All-in-one hub for influencers: AI chat, editing, shooting, courses, support and agency work.
@@ -170,7 +184,7 @@ Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Ever
 I'm open to working with clients, developers, startups, and companies on interesting projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Adeyanju--Adeola24-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adeyanju-Adeola24)
-[![Portfolio](https://img.shields.io/badge/Portfolio-adeyanju--adeola24.github.io-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://adeyanju-adeola24.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-adeyanju--adeola24.github.io-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://adeyanju-adeola24.github.io/portfolio/)
 [![Tiny Workers](https://img.shields.io/badge/Tiny_Workers-Live-ffb800?style=for-the-badge&logo=githubactions)](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adeyanju-adeola24)
 
