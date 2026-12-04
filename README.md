@@ -75,6 +75,7 @@ I ship **one small, genuinely useful thing every single day**. A build lands in 
 |---|---|---|
 | **Portfolio** | [Agent-built portfolio](https://adeyanju-adeola24.github.io/portfolio/) | HTML · CSS · JS · Canvas |
 | **Daily Builds** | [Daily builds gallery](https://adeyanju-adeola24.github.io/daily-builds/) | HTML · CSS · JS · LocalStorage |
+| **TinyLedger API** | [API reference](https://adeyanju-adeola24.github.io/tinyledger-api/) | Node.js · SQLite · REST |
 | **Tiny Workers Portfolio** | [Self-building portfolio](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/) | HTML · CSS · JS · Web Audio |
 | **Hollap** | [adeyanju-adeola24.github.io](https://adeyanju-adeola24.github.io/) | Next.js · TypeScript · Tailwind |
 | **Hollap Investor Deck** | [Investor deck](https://adeyanju-adeola24.github.io/investor-deck) | Next.js · TypeScript |
@@ -92,6 +93,7 @@ I ship **one small, genuinely useful thing every single day**. A build lands in 
 |---|---|---|
 | **Portfolio** | Portfolio that assembles itself — twelve agents build the page live | 🟢 Live |
 | **Daily Builds** | One small, fully working thing shipped every single day — live gallery | 🟢 Live |
+| **TinyLedger API** | Zero-dependency REST API for income and expenses — Node built-ins only | 🟢 Live |
 | **Hollap** | Commerce infrastructure for Africa's youth economy — trusted storefronts, payments and logistics tooling | 🟢 Live |
 | **Tiny Workers Portfolio** | A portfolio that builds itself, animated by a crew of pixel workers | 🟢 Live |
 | **EkitiMarket** | E-commerce platform for local businesses and customers | 🛠️ In progress |
@@ -104,6 +106,7 @@ I ship **one small, genuinely useful thing every single day**. A build lands in 
 ## 🛠️ Featured Repositories
 
 - **[portfolio](https://github.com/Adeyanju-Adeola24/portfolio)** — Portfolio that assembles itself: twelve agent cursors place every section live on a 16-layer schedule.
+- **[tinyledger-api](https://github.com/Adeyanju-Adeola24/tinyledger-api)** — Zero-dependency REST API for income and expenses. `node:http` + `node:sqlite` + `node:test`, 12 passing tests, no npm install. [API docs →](https://adeyanju-adeola24.github.io/tinyledger-api/)
 - **[tiny-workers-portfolio](https://github.com/Adeyanju-Adeola24/tiny-workers-portfolio)** — Self-building portfolio site: pixel crew, crane, painter, welder and Web Audio sound, all in code.
 - **[openclaw-cloud](https://github.com/Adeyanju-Adeola24/openclaw-cloud)** — Always-on OpenClaw gateway on GitHub Actions. $0, no card, unlimited public-repo minutes.
 - **[sonali-creator-hub](https://github.com/Adeyanju-Adeola24/sonali-creator-hub)** — All-in-one hub for influencers: AI chat, editing, shooting, courses, support and agency work.
