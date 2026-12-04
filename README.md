@@ -15,6 +15,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-adeyanju--adeola24.github.io-0ea5e9?style=for-the-badge&logo=github)](https://adeyanju-adeola24.github.io/portfolio/)
 [![Hollap](https://img.shields.io/badge/Hollap-Live-ff5c35?style=for-the-badge&logo=vercel)](https://adeyanju-adeola24.github.io/)
 [![Tiny Workers](https://img.shields.io/badge/Tiny_Workers-Portfolio-ffb800?style=for-the-badge&logo=githubactions)](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/)
+[![Daily Builds](https://img.shields.io/badge/Daily_Builds-One_per_day-3ddc97?style=for-the-badge&logo=githubactions)](https://adeyanju-adeola24.github.io/daily-builds/)
 [![GitHub](https://img.shields.io/badge/GitHub-Adeyanju--Adeola24-181717?style=for-the-badge&logo=github)](https://github.com/Adeyanju-Adeola24)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Gateway-ff6b35?style=for-the-badge&logo=openclaw)](https://github.com/Adeyanju-Adeola24/openclaw-cloud)
 [![Top Lang](https://img.shields.io/badge/Top_Language-JavaScript-f7df1e?style=for-the-badge&logo=javascript)](https://github.com/Adeyanju-Adeola24)
@@ -58,11 +59,22 @@ Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Ever
 
 ---
 
+## 📅 Daily Builds
+
+I ship **one small, genuinely useful thing every single day**. A build lands in the morning, gets tested, gets pushed, and goes live — utilities, games, developer tools, visualisers, generators. All original code, all browser-only, no API keys.
+
+[![Daily Builds](assets/daily-builds.png)](https://adeyanju-adeola24.github.io/daily-builds/)
+
+**[Open the gallery →](https://adeyanju-adeola24.github.io/daily-builds/)** · **[Source code →](https://github.com/Adeyanju-Adeola24/daily-builds)**
+
+---
+
 ## 🌐 Live Sites
 
 | Project | Live Site | Stack |
 |---|---|---|
 | **Portfolio** | [Agent-built portfolio](https://adeyanju-adeola24.github.io/portfolio/) | HTML · CSS · JS · Canvas |
+| **Daily Builds** | [Daily builds gallery](https://adeyanju-adeola24.github.io/daily-builds/) | HTML · CSS · JS · LocalStorage |
 | **Tiny Workers Portfolio** | [Self-building portfolio](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/) | HTML · CSS · JS · Web Audio |
 | **Hollap** | [adeyanju-adeola24.github.io](https://adeyanju-adeola24.github.io/) | Next.js · TypeScript · Tailwind |
 | **Hollap Investor Deck** | [Investor deck](https://adeyanju-adeola24.github.io/investor-deck) | Next.js · TypeScript |
@@ -79,6 +91,7 @@ Plain HTML, CSS and JavaScript — no frameworks, no build step, no assets. Ever
 | Project | Description | Status |
 |---|---|---|
 | **Portfolio** | Portfolio that assembles itself — twelve agents build the page live | 🟢 Live |
+| **Daily Builds** | One small, fully working thing shipped every single day — live gallery | 🟢 Live |
 | **Hollap** | Commerce infrastructure for Africa's youth economy — trusted storefronts, payments and logistics tooling | 🟢 Live |
 | **Tiny Workers Portfolio** | A portfolio that builds itself, animated by a crew of pixel workers | 🟢 Live |
 | **EkitiMarket** | E-commerce platform for local businesses and customers | 🛠️ In progress |
