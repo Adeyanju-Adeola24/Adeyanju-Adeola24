@@ -76,6 +76,7 @@ I ship **one small, genuinely useful thing every single day**. A build lands in 
 | **Portfolio** | [Agent-built portfolio](https://adeyanju-adeola24.github.io/portfolio/) | HTML · CSS · JS · Canvas |
 | **Daily Builds** | [Daily builds gallery](https://adeyanju-adeola24.github.io/daily-builds/) | HTML · CSS · JS · LocalStorage |
 | **TinyLedger API** | [API reference](https://adeyanju-adeola24.github.io/tinyledger-api/) | Node.js · SQLite · REST |
+| **Revision Sprint** | [Study timer and flashcards](https://adeyanju-adeola24.github.io/daily-builds/projects/2026-12-05-revision-sprint/) | HTML · CSS · JS · localStorage |
 | **Tiny Workers Portfolio** | [Self-building portfolio](https://adeyanju-adeola24.github.io/tiny-workers-portfolio/) | HTML · CSS · JS · Web Audio |
 | **Hollap** | [adeyanju-adeola24.github.io](https://adeyanju-adeola24.github.io/) | Next.js · TypeScript · Tailwind |
 | **Hollap Investor Deck** | [Investor deck](https://adeyanju-adeola24.github.io/investor-deck) | Next.js · TypeScript |
@@ -94,6 +95,7 @@ I ship **one small, genuinely useful thing every single day**. A build lands in 
 | **Portfolio** | Portfolio that assembles itself — twelve agents build the page live | 🟢 Live |
 | **Daily Builds** | One small, fully working thing shipped every single day — live gallery | 🟢 Live |
 | **TinyLedger API** | Zero-dependency REST API for income and expenses — Node built-ins only | 🟢 Live |
+| **Revision Sprint** | Study timer plus spaced-repetition flashcards — part of the daily builds | 🟢 Live |
 | **Hollap** | Commerce infrastructure for Africa's youth economy — trusted storefronts, payments and logistics tooling | 🟢 Live |
 | **Tiny Workers Portfolio** | A portfolio that builds itself, animated by a crew of pixel workers | 🟢 Live |
 | **EkitiMarket** | E-commerce platform for local businesses and customers | 🛠️ In progress |
